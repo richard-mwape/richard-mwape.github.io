@@ -1,17 +1,17 @@
 [
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Richard Mwape",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "This page will have all my publications"
   },
   {
-    "objectID": "portfolio.html",
-    "href": "portfolio.html",
-    "title": "My Portfolio",
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Analysis of DHS Data",
     "section": "",
-    "text": "Analysis of DHS Data\n\n\n\ncode\n\nanalysis\n\nr\n\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\nRichard Mwape\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\nRichard Mwape\n\n\n\n\n\nNo matching items"
+    "text": "This was a project using DHS data. You can find the project here"
   },
   {
     "objectID": "index.html",
@@ -21,10 +21,17 @@
     "text": "Richard Mwape is a medical doctor, infectious disease researcher, and PhD candidate at the London School of Hygiene & Tropical Medicine (LSHTM), based at Zambart in Lusaka, Zambia. Supported by an EDCTP3 fellowship through the Southern Africa Research Capacity Network (SOFAR), his doctoral research focuses on validating clinical, laboratory (host-response biomarkers), and radiological tools to predict disease severity in children with febrile and respiratory illnesses, work aimed at transforming pediatric triage and care in resource-limited settings."
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Analysis of DHS Data",
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "My Portfolio",
     "section": "",
-    "text": "This was a project using DHS data. You can find the project here"
+    "text": "Analysis of DHS Data\n\n\n\ncode\n\nanalysis\n\nr\n\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\nRichard Mwape\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\nRichard Mwape\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   }
 ]
