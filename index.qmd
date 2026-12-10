@@ -1,0 +1,18 @@
+---
+title: "Richard Mwape"
+image: mwape.jpg
+about:
+  template: jolla
+  links:
+    - icon: twitter-x
+      text: X
+      href: https://x.com/richard_k_mwape
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/richardmwape/
+    - icon: github
+      text: Github
+      href: https://github.com/richard-mwape
+---
+
+Richard Mwape is a medical doctor, infectious disease researcher, and PhD candidate at the London School of Hygiene & Tropical Medicine (LSHTM), based at Zambart in Lusaka, Zambia. Supported by an EDCTP3 fellowship through the Southern Africa Research Capacity Network (SOFAR), his doctoral research focuses on validating clinical, laboratory (host-response biomarkers), and radiological tools to predict disease severity in children with febrile and respiratory illnesses, work aimed at transforming pediatric triage and care in resource-limited settings.

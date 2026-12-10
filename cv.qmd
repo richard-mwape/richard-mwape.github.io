@@ -1,0 +1,7 @@
+---
+page-layout: full
+---
+
+<iframe src="mwape_cv.pdf" width="100%" height="850px" style="border: none;">
+
+</iframe>

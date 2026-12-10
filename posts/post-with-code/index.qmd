@@ -1,0 +1,9 @@
+---
+title: "Analysis of DHS Data"
+author: "Richard Mwape"
+date: "2026-12-10"
+categories: [code, analysis, r]
+image: "image.jpg"
+---
+
+This was a project using DHS data. You can find the project [here](https://demolandscape.info/){target="\_blank"}
